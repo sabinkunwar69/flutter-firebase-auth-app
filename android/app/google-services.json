@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "601923667946",
+    "project_id": "fir-authentication-app-d3532",
+    "storage_bucket": "fir-authentication-app-d3532.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:601923667946:android:2739b1730ed8e90ab29493",
+        "android_client_info": {
+          "package_name": "com.example.firebase_authentication_app"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "601923667946-enbjpcftvoip4v8s5ppcp4q58i8ora1g.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.firebase_authentication_app",
+            "certificate_hash": "78a8ef8f9f5cbf238300a3e19a26fd13dd5576e9"
+          }
+        },
+        {
+          "client_id": "601923667946-j58svpeqhiqi8cnm5558m3b8bk6sp14k.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDFntAx4veM9IrwOc_NRVz0LUyxGf5XfSw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "601923667946-j58svpeqhiqi8cnm5558m3b8bk6sp14k.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
